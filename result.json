@@ -1,0 +1,1372 @@
+{
+    "isSelf": true,
+    "content": {
+        "intro": {
+            "parts": [
+                "<p>As an ENFJ (Protagonist), you possess a unique blend of charisma, empathy, and idealism that sets you apart in any crowd. Your natural ability to inspire and lead others is matched only by your deep-seated desire to make a positive impact on the world around you. You have an uncanny knack for understanding people\u2019s emotions and motivations, often sensing what others need before they even realize it themselves.<\/p>\n<p>Your gift for communication allows you to articulate your visionary ideas with passion and conviction, drawing others into your orbit and motivating them to join your cause. You thrive on meaningful connections and have a remarkable talent for bringing out the best in those around you. However, your idealistic nature can sometimes set you up for disappointment when reality falls short of your lofty expectations.<\/p>",
+                "<p>Your empathetic nature is both your greatest strength and your potential Achilles\u2019 heel. While it allows you to form deep, authentic connections with others, it can also leave you vulnerable to emotional exhaustion. You may find yourself taking on others\u2019 problems as your own, sometimes at the expense of your own well-being.<\/p>\n<p>As a natural-born leader, you have an innate ability to rally people around a common goal. Your enthusiasm is infectious, and you excel at creating harmonious, productive environments. However, you may struggle with criticism or conflict, as your desire for harmony can sometimes lead you to avoid necessary confrontations. Learning to balance your idealism with pragmatism and your care for others with self-care will be key to your personal and professional fulfillment.<\/p>"
+            ],
+            "traitsTitle": "Personality Traits",
+            "image": {
+                "src": "https:\/\/www.16personalities.com\/static\/images\/profile\/reports\/protagonist\/profile_scene_protagonist_personality_traits_neutral_male.svg",
+                "alt": "A happy ENFJ (Protagonist) man planting a flag on a lunar surface with two fellow astronauts. A lunar rover roams beside them and a rocket ship is visible in the background among the stars."
+            }
+        },
+        "career": {
+            "key": "career",
+            "title": "Your Career Path",
+            "intro": "<p>Your career path is likely to be driven by a deep-seated need to make a meaningful difference in people\u2019s lives. You thrive in roles that allow you to inspire, guide, and develop others, making you an excellent teacher, counselor, or team leader. Your natural charisma and ability to articulate a compelling vision make you a standout in fields like human resources, public relations, or non-profit management.<\/p>\n<p>While you excel in collaborative environments and roles that involve personal interaction, you may find yourself less fulfilled by solitary or highly analytical work. Your challenge lies in balancing your idealistic drive with practical realities, and in learning to value the smaller, day-to-day contributions as much as the grand, world-changing gestures. Your ability to positively influence even one person\u2019s life is a significant achievement in itself.<\/p>",
+            "image": {
+                "src": "https:\/\/www.16personalities.com\/static\/images\/profile\/reports\/protagonist\/profile_scene_protagonist_your_career_path_neutral_male.svg",
+                "alt": "An ENFJ (Protagonist) man preparing for a speech with three colleagues in a park setting. A podium with microphone stands nearby, and green bunting hangs overhead with city buildings visible in the background. A dog stands among the group."
+            },
+            "traits": [
+                {
+                    "title": "Perfectionism",
+                    "subtitle": "Your tendency to set high standards for yourself and others, often striving for flawlessness in your work and personal life.",
+                    "score": 100
+                },
+                {
+                    "title": "Ambition",
+                    "subtitle": "The strength of your desire to achieve goals, succeed, and make a meaningful impact in your chosen areas of life.",
+                    "score": 100
+                },
+                {
+                    "title": "Motivation",
+                    "subtitle": "Your inner drive to take action, pursue your goals, and keep moving forward, even when faced with challenges.",
+                    "score": 100
+                },
+                {
+                    "title": "Desire to Lead",
+                    "subtitle": "Your inclination to take charge, guide others, and shape the direction of projects or groups.",
+                    "score": 100
+                }
+            ],
+            "insights": [
+                {
+                    "title": "Your Strengths",
+                    "points": [
+                        {
+                            "title": "Building Genuine Connections",
+                            "subtitle": "People naturally warm to you because you authentically show interest in their well-being."
+                        },
+                        {
+                            "title": "Encouraging Team Spirit",
+                            "subtitle": "You effortlessly create cohesive groups where everyone feels included and valued."
+                        },
+                        {
+                            "title": "Insightful Problem-Solving",
+                            "subtitle": "You quickly detect underlying issues, allowing you to offer smart and empathetic solutions."
+                        },
+                        {
+                            "title": "Effective Communication",
+                            "subtitle": "You convey ideas clearly, inspiring confidence and enthusiasm in your listeners."
+                        },
+                        {
+                            "title": "Motivating Mentor",
+                            "subtitle": "You find satisfaction in bringing out colleagues\u2019 hidden strengths and talents."
+                        },
+                        {
+                            "title": "Adaptable Initiative",
+                            "subtitle": "You become energized when exploring fresh, creative approaches to familiar tasks."
+                        }
+                    ],
+                    "locked": false,
+                    "icon": "strength",
+                    "key": "cta-premium-report-career-strengths"
+                },
+                {
+                    "title": "Your Weaknesses",
+                    "points": [
+                        {
+                            "title": "Overinvesting Yourself",
+                            "subtitle": "Driven by a deep care, you can exhaust yourself trying to improve others\u2019 lives at work."
+                        },
+                        {
+                            "title": "Sensitive to Criticism",
+                            "subtitle": "Even constructive feedback might linger uncomfortably in your thoughts."
+                        },
+                        {
+                            "title": "Overlooking Practical Limits",
+                            "subtitle": "Your noble ambitions occasionally make you underestimate logistical realities."
+                        },
+                        {
+                            "title": "Avoiding Necessary Conflict",
+                            "subtitle": "Your wish to maintain harmony can lead you to skip discussions that need to happen."
+                        },
+                        {
+                            "title": "Reluctant to Delegate",
+                            "subtitle": "Because you want things done well, you hesitate to entrust important tasks to others."
+                        },
+                        {
+                            "title": "Taking Things Personally",
+                            "subtitle": "You may interpret professional setbacks as personal shortcomings."
+                        }
+                    ],
+                    "locked": false,
+                    "icon": "weakness",
+                    "key": "cta-premium-report-career-weaknesses"
+                },
+                {
+                    "title": "Career Ideas You Might Love",
+                    "cta": "Get the full report to unlock 10 career paths tailored to your personality.",
+                    "points": [
+                        {
+                            "title": "Oyecprhyaet aro ru",
+                            "subtitle": "Naiwr udueu ssideoomin dso lgnrbiaesbyrveugfernst oi-aefene he npe femyloaltlr tnaajri o  oro p yc enf "
+                        },
+                        {
+                            "title": "Yc ooatecharyr pearrr uu",
+                            "subtitle": "Elltes  doi aib sot e mefofisenwa iynonnemnug rln rrael- a hpfnmgurnjstus ryv eeni eetomteoraocd fbiymoi a edtrup"
+                        },
+                        {
+                            "title": "Ycert r yuraae pareoorrpuceh ",
+                            "subtitle": " nin mrv de  ephrunmtitafn tnlroseie dblgeoaelge tum-b amees oo oamj nonnaefe i eteia usporeitfoicosrfcysury r bygonwmn tehld i"
+                        },
+                        {
+                            "title": "H ryptaure corae",
+                            "subtitle": "Irameyg daiseihfuse ndlf-tbrlwmenou  u odon ua eny famrelrbse  ao ntejesafl nieo teosrynpgi opcrienv  ro"
+                        },
+                        {
+                            "title": "E acpyoaurhye torr",
+                            "subtitle": "Eiesratweyraimny o e  nonbmraenlan lsfrrul nasi tuppetscvurfoedgaiy lsi me-gfu ooedio eb do rim nhej  oefn"
+                        },
+                        {
+                            "title": "Y hrecu ry oppaaeeao retrcurar",
+                            "subtitle": "Noffa  yeo tmjbpbbniotodei nutyoerh epbmirnyom oden aade nms  eetauc e isnfieftgeeserm lonwacgenulro thtslmi rgesui  -e  vrniaol r"
+                        },
+                        {
+                            "title": "Raoeaeutorrereca urcr hy yp",
+                            "subtitle": "Lo prn  t-  citr p ooto ai nufevaalaetuesn  gmjebamftmhnomsenedb ghswlicfyie mbis yrroreaeo yunl  eietnuoeftoomiernsidrnnd ge "
+                        },
+                        {
+                            "title": "Rcoycpu uerror t yaaahe",
+                            "subtitle": "Sufrnban meno eedetf linoicwi a res uimgdet  d r saefmylr ye-nhn rolyoeorruemsbvngoef eataio spi anjl upo"
+                        },
+                        {
+                            "title": "Rcecraurrrpuheaeoot  yy a",
+                            "subtitle": "Neyn eeimdsvuind prnerooitfbtasutn   oiele oiuny w-e mtorfsblaln  o gbtejr rcasem da gaemlo ihnacee suot nifo orefypmer"
+                        },
+                        {
+                            "title": "Erca oryrcaphureaue oret yr",
+                            "subtitle": "Srdd hnrelnuotdmfusn iri teyy otosrfaesogfl-rnease bf n eu ivbaa op ilra ye   gi eaicupooermlnenon ejwe"
+                        }
+                    ],
+                    "locked": true,
+                    "icon": "chart-user-green",
+                    "key": "cta-premium-report-career-ideas"
+                },
+                {
+                    "title": "Work Styles that Suit You",
+                    "cta": "Get the full report to discover 6 work styles that bring out your best.",
+                    "points": [
+                        {
+                            "title": "R cey eophuoruayrta",
+                            "subtitle": "Mitmlni crnnponbife-tmejya  md ldre soonf oftefo leiyn glna geetepsw ess e seteodriarhao bunaueiu tbryrmr co i  umvenaoo"
+                        },
+                        {
+                            "title": "Ar orhatru ceocyyp eur",
+                            "subtitle": "R  ifceb oi rm nngyoeeefnlrwllrobfntdouortup egsusad -nai aaiev lfnrr esedpitoeesyjn ouy sa a in m eeh"
+                        },
+                        {
+                            "title": "A uaep rtruhraerooreycr cye",
+                            "subtitle": "Nsoomenurenbtir o  inaen iyulfwase g  ree a frfno ed jyrmiulgepefoo bmuabi  omteeissllstcnnhnpo-t aetddemr i vyarot "
+                        },
+                        {
+                            "title": "Ha tacepy erry carorruuo",
+                            "subtitle": "Omtnoe p rd s aeoisayirn jr ei-oulrrona elsmenbvs otemadncfsei  gurilnmti f np aeoeeru ued fiynayo gwehfbl"
+                        },
+                        {
+                            "title": "Urypactr eeyoahr ",
+                            "subtitle": " ios nohonlenlitsm  ritaetmcreeeytbsfa eungnni s yraeu  ouboptommm dl  osvegjiwtemi eehucoanrf   rybageaf dfoo nen i-lnedperrti"
+                        },
+                        {
+                            "title": "Ue arehuccy eearrptoar yorr",
+                            "subtitle": "Ng ubem aanfefe iiu hrrronie f aunien sd bav  eloston uslnl-jrseilet  r  rriamydoonfyosopeetpdw eeycga"
+                        }
+                    ],
+                    "locked": true,
+                    "icon": "chart-user-green",
+                    "key": "cta-premium-report-work-styles"
+                }
+            ],
+            "tools": [
+                {
+                    "title": "Job Burnout Test",
+                    "descriptionHtml": "We\u2019ve all heard the word \u201cburnout.\u201d But what does it mean to you? This test will guide you as you take a look at how burnout affects you.",
+                    "time": "45 minutes",
+                    "completions": 11132,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/burnout.svg?v=2?v=2",
+                    "imageAlt": "A weary musician \u2013 an exhausted man sits at his cluttered piano surrounded by crumpled papers and musical instruments.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-job-burnout.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-job-burnout.png",
+                    "type": "standard-test",
+                    "slug": "job-burnout",
+                    "completed": false,
+                    "teaserHtml": "<p>This in-depth test examines and explains many factors that can lead to job burnout, asking detailed questions and offering extensive analysis of your responses. Assessing your level of burnout can be critical for maintaining job satisfaction and productivity. This is a highly useful tool for monitoring changes over time, allowing you to narrow in on the exact nature and cause of stress \u2013 so that you can do something about it.<\/p>\n<p>Some people don\u2019t realize just how subtly burnout can creep in and sabotage an otherwise promising, enjoyable career path. Even a few negative factors can ruin your work experience, wearing you down if left unaddressed. But maintaining (or reviving) your zest, cheer, and enthusiasm on the job is important not only for your health but also for your career growth \u2013 your happiness shows in your work. This test is like a canary in a mineshaft. What will it tell you?<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/job-burnout",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/job-burnout",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/job-burnout"
+                    }
+                },
+                {
+                    "title": "Career Values",
+                    "descriptionHtml": "What aspects matter most to you in your job? What career options align with your values? This tool will help you answer these questions.",
+                    "time": "20 minutes",
+                    "completions": 20738,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/career_values.svg?v=2?v=2",
+                    "imageAlt": "A woman pondering \u2013 she sits at a desk while her thoughts about architecture, nature, and space are projected behind her.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-career-values.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-career-values.png",
+                    "type": "custom-test",
+                    "slug": "career-values",
+                    "completed": false,
+                    "teaserHtml": "<p>This straightforward, illuminating assessment helps you define your ideal values in a career. It\u2019s a great way to measure your current situation and get some valuable perspective on where you are \u2013 and where you might want to go. Simple, easy-to-follow directions lead to a summary designed to aid your own evaluation of what matters to you.<\/p>\n<p>Most people can\u2019t get everything they want in a job, so it is a wise idea to prioritize the things that are most important to you. Here, we\u2019ll help you organize your thoughts and priorities into a clear picture of what you value <em>most<\/em>. The first step toward the job of your dreams doesn\u2019t have to be big to be meaningful, so take this opportunity to move forward. We\u2019re with you.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/career-values",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/career-values",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/career-values"
+                    }
+                },
+                {
+                    "title": "Leadership Styles Test",
+                    "descriptionHtml": "What is your leadership style? There is no right or wrong answer to that question. This test will help clarify your preferred approach.",
+                    "time": "20 minutes",
+                    "completions": 30747,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/leadership_2.svg?v=2?v=2",
+                    "imageAlt": "A group of leaders \u2013 four superheroes gather around a screen discussing a mission to save a cat.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-leadership-styles.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-leadership-styles.png",
+                    "type": "standard-test",
+                    "slug": "leadership-styles",
+                    "completed": false,
+                    "teaserHtml": "<p>Are you more task- or people-oriented? That\u2019s just one aspect of how you interact with others at work that can have a big effect on your career. In this assessment, we offer analysis of your preferred approaches to three key facets of leadership. We\u2019ll lay out some pros and cons along with helpful tips on how you can evolve your leadership style to be more balanced and effective in your job. <\/p>\n<p>Not all leadership strategies are equally suitable, depending on the circumstances, so examining the ramifications of your methods is the key to success \u2013 even if you\u2019re not in a leadership position. If the leadership style you favor isn\u2019t the one you\u2019re working under, friction may result. Having a deeper, more objective understanding of leadership itself will help you optimize your situation, whether you\u2019re the boss or not. Intrigued? You should be. Come take a closer look.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/leadership-styles",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/leadership-styles",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/leadership-styles"
+                    }
+                },
+                {
+                    "title": "Leadership Styles II Test",
+                    "descriptionHtml": "The second part of our Leadership Styles test will explore your desire to be a leader and willingness to delegate power.",
+                    "time": "20 minutes",
+                    "completions": 13754,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/leadership_1.svg?v=2?v=2",
+                    "imageAlt": "A band fronts a charity show \u2013 a woman sings and plays guitar, a man plays bass, and another man plays drums.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-leadership-styles-ii.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-leadership-styles-ii.png",
+                    "type": "standard-test",
+                    "slug": "leadership-styles-ii",
+                    "completed": false,
+                    "teaserHtml": "<p>This test explores your leadership inclination and style \u2013 how likely you are to take on leadership and how you manage others when you\u2019re in charge. We\u2019ll explain different leadership styles and how yours can affect your interactions with others. This feedback will help you evaluate and refine your approach to dealing with people, whether or not you see yourself as a leader.<\/p>\n<p>Your leadership style may have farther-reaching ramifications on your life than just your work. It relates to how comfortable you are putting responsibility in the hands of others, which can matter in all kinds of situations, both professional and personal. Understanding yourself better in this area can reveal some surprising things \u2013 and some great opportunities to improve the results you get with others. <\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/leadership-styles-ii",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/leadership-styles-ii",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/leadership-styles-ii"
+                    }
+                },
+                {
+                    "title": "Academic Exploration Test",
+                    "descriptionHtml": "Do you ever wonder what areas of study might suit your personality? Find out which subjects might be the most satisfying for you.",
+                    "time": "30 minutes",
+                    "completions": 12444,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/academic_exploration.svg?v=2?v=2",
+                    "imageAlt": "A woman in thought \u2013 she sits at a desk near screens showing math equations, shapes, and music notes.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-academic-exploration.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-academic-exploration.png",
+                    "type": "standard-test",
+                    "slug": "academic-exploration",
+                    "completed": false,
+                    "teaserHtml": "<p>This test asks detailed, understandable questions to help identify your areas of academic compatibility and aptitude. Then, we provide guidance and suggestions to help you investigate an inspiring path of learning and accomplishment. The choice is yours, and examining your fundamental interests yields a broader view of where you might want to go.<\/p>\n<p>That\u2019s important because deciding what to learn can be confusing. Though you will probably consider many facets when choosing an area of study, the core rewards of engagement and excitement remain extremely important. They help ensure that you will excel, no matter what you\u2019re learning, because you\u2019ll be hungry for more \u2013 and happy. We\u2019ll help you keep that in sight as you explore your options and make decisions. You\u2019ve got this. Let\u2019s go!<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/academic-exploration",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/academic-exploration",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/academic-exploration"
+                    }
+                },
+                {
+                    "title": "Goal Orientation Test",
+                    "descriptionHtml": "What\u2019s the underlying motivation you feel when confronting a challenge? See which of the Goal Orientations influences you most.",
+                    "time": "10 minutes",
+                    "completions": 14921,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/goal_orientation.svg?v=2?v=2",
+                    "imageAlt": "Disagreeing about goals \u2013 a relaxed man rests in a chair while his angry wife points at weights and imagines him running a race.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-goal-orientation.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-goal-orientation.png",
+                    "type": "standard-test",
+                    "slug": "goal-orientation",
+                    "completed": false,
+                    "teaserHtml": "<p>Succeeding at what\u2019s important to you can depend on how you pursue it, but there are different kinds of goal orientations. In this assessment, we help you explore the underlying mindsets that affect your motivation and goal achievement \u2013 and we provide advice on leveraging your preferred methods for success.<\/p>\n<p>Getting what you want from life is a lot easier when you have the right mindset, and different things work better for different people. This tool can help you be more mindful in your decision-making, boosting your chances of achieving whatever your heart desires \u2013 and reducing your worry. A good goal is worth taking chances for, and we can help success feel a little easier.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/goal-orientation",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/goal-orientation",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/goal-orientation"
+                    }
+                },
+                {
+                    "title": "Type Guesser (Workplace)",
+                    "descriptionHtml": "Are you trying to figure out what personality type your coworker belongs to? You may find that this simple tool helps.",
+                    "time": "10 minutes",
+                    "completions": 29844,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/type_guesser_workplace.svg?v=2?v=2",
+                    "imageAlt": "Coworkers talking \u2013 a casually dressed man sits at his computer and a woman in black with piercings stands nearby.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-type-guesser-workplace.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-type-guesser-workplace.png",
+                    "type": "type-guesser",
+                    "slug": "workplace",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": null,
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/workplace",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/type-guessers\/workplace",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/workplace"
+                    }
+                },
+                {
+                    "title": "Type Guesser (Academic)",
+                    "descriptionHtml": "Are you trying to figure out what personality type your classmate belongs to? You may find that this simple tool helps.",
+                    "time": "10 minutes",
+                    "completions": 60007,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/type_guesser_academic.svg?v=2?v=2",
+                    "imageAlt": "Classmates talking \u2013 a student with a backpack and a book talks to another student in front of a school.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-type-guesser-academic.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-type-guesser-academic.png",
+                    "type": "type-guesser",
+                    "slug": "academic",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": null,
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/academic",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/type-guessers\/academic",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/academic"
+                    }
+                }
+            ],
+            "isPrivate": false,
+            "showTests": false,
+            "suiteCtaData": {
+                "title": "Unlock Your True Career Potential",
+                "intro": "Upgrade to the <a class=\"link--inline\" href=\"https:\/\/www.16personalities.com\/premium\/premium-report\">Premium Career Suite<\/a> for deeper career exploration:",
+                "benefits": [
+                    {
+                        "title": "70+ page career guide",
+                        "subtitle": "Discover how you learn, your professional needs, and how to leverage your strengths for meaningful work",
+                        "icon": "images\/icons\/articles-page-blue.svg",
+                        "color": "blue"
+                    },
+                    {
+                        "title": "Additional career tests",
+                        "subtitle": "Get recommendations based on your personal job preferences, career values, leadership style, burnout risk, and more",
+                        "icon": "animations\/sales\/analysts\/careers.svg",
+                        "color": "purple"
+                    },
+                    {
+                        "title": "AI mentors",
+                        "subtitle": "Get 24\/7 personalized help with applications, networking, interviews, and career transitions based on your unique profile",
+                        "icon": "images\/teams\/test\/why-communication.svg",
+                        "color": "green"
+                    },
+                    {
+                        "title": "Work relationships",
+                        "subtitle": "Master collaboration with any personality type and build authentic professional connections",
+                        "icon": "animations\/sales\/explorers\/friendships.svg",
+                        "color": "yellow"
+                    }
+                ]
+            },
+            "suiteMaterialData": null
+        },
+        "personal-growth": {
+            "key": "personal-growth",
+            "title": "Your Personal Growth",
+            "intro": "<p>Your journey of personal growth is fueled by an insatiable desire for self-improvement and a genuine commitment to becoming the best version of yourself. You set high standards for your own behavior and are often your own harshest critic. While this drive can lead to remarkable personal development, it\u2019s crucial to temper it with self-compassion and realistic expectations.<\/p>\n<p>A key area of growth for you involves learning to set healthy boundaries and prioritize self-care. Your natural inclination to put others\u2019 needs before your own can lead to burnout if left unchecked. Developing practical skills to complement your idealistic nature, and learning to appreciate the value of solitude and introspection, will contribute significantly to your personal evolution and overall well-being.<\/p>",
+            "image": {
+                "src": "https:\/\/www.16personalities.com\/static\/images\/profile\/reports\/protagonist\/profile_scene_protagonist_your_personal_growth_neutral_male.svg",
+                "alt": "An ENFJ (Protagonist) man sits working at a desk surrounded by stacks of documents while a nervous colleague carries over a new stack of papers, bringing more work. City buildings are visible through the windows."
+            },
+            "traits": [
+                {
+                    "title": "Resilience",
+                    "subtitle": "Your ability to recover from setbacks, adapt to change, and keep going in the face of adversity.",
+                    "score": 100
+                },
+                {
+                    "title": "Confidence",
+                    "subtitle": "The level of trust you have in your own abilities, judgments, and worth.",
+                    "score": 100
+                },
+                {
+                    "title": "Grit",
+                    "subtitle": "Your perseverance and passion for long-term goals, even when progress is slow or obstacles arise.",
+                    "score": 100
+                },
+                {
+                    "title": "Sense of Control",
+                    "subtitle": "How much you feel you can influence the events and outcomes in your life, rather than feeling at the mercy of external forces.",
+                    "score": 100
+                }
+            ],
+            "insights": [
+                {
+                    "title": "Your Strengths",
+                    "points": [
+                        {
+                            "title": "Committed to Improvement",
+                            "subtitle": "You are always looking to deepen your self-awareness and strengthen your character."
+                        },
+                        {
+                            "title": "Vivid Imagination",
+                            "subtitle": "Your ability to envision meaningful changes fuels your motivation to grow."
+                        },
+                        {
+                            "title": "Embracing New Experiences",
+                            "subtitle": "You proactively seek unfamiliar opportunities that stretch and enrich you."
+                        },
+                        {
+                            "title": "Emotionally Intuitive",
+                            "subtitle": "You trust your heart, guiding you toward sincere and purposeful paths forward."
+                        },
+                        {
+                            "title": "Staying Optimistic",
+                            "subtitle": "You instinctively focus on possibilities, nurturing hope even through hardships."
+                        },
+                        {
+                            "title": "Thoughtful Self-Reflection",
+                            "subtitle": "You regularly assess your decisions and actions, continually refining yourself."
+                        }
+                    ],
+                    "locked": false,
+                    "icon": "strength",
+                    "key": "cta-premium-report-personal-growth-strengths"
+                },
+                {
+                    "title": "Your Weaknesses",
+                    "points": [
+                        {
+                            "title": "Unrealistic Expectations",
+                            "subtitle": "You can set exhausting standards for your growth, and become disappointed if shortfalls occur."
+                        },
+                        {
+                            "title": "Losing Yourself in Others",
+                            "subtitle": "In your desire to grow, you can unwittingly mirror others\u2019 expectations and lose sight of your own desires."
+                        },
+                        {
+                            "title": "Impatient for Results",
+                            "subtitle": "You may allow your eagerness for self-improvement to cause unnecessary stress or frustration when outcomes delay."
+                        },
+                        {
+                            "title": "Neglecting Rest",
+                            "subtitle": "You often prioritize your development over sufficient relaxation and leisure."
+                        },
+                        {
+                            "title": "Difficulty Accepting Limitations",
+                            "subtitle": "Your optimism sometimes prevents you from realistically acknowledging personal limits."
+                        },
+                        {
+                            "title": "Harsh Inner Criticism",
+                            "subtitle": "You regularly judge yourself too harshly, forgetting to credit your considerable progress."
+                        }
+                    ],
+                    "locked": false,
+                    "icon": "weakness",
+                    "key": "cta-premium-report-personal-growth-weaknesses"
+                },
+                {
+                    "title": "What Energizes You",
+                    "cta": "Get the full report to reveal 6 ways to tap into your natural energy.",
+                    "points": [
+                        {
+                            "title": "Rhyaea coctrpe ruoryau ",
+                            "subtitle": "Erraaldudinhft i a lelpto eueeeoogtronormsneatyr ett urnlm e ngsm  eni u f eicsn-entnibe shesdrnfymfyj mbo oa iwpvomoc o aigib"
+                        },
+                        {
+                            "title": "Uu orcaroreeyhrac tyreeap ",
+                            "subtitle": "Teei hu  erastnela u enmftfneogmoi s liymonsl be  aen  defejlnaweanryomoigpfuuc rotsdmribnrysipavi  oe-drro "
+                        },
+                        {
+                            "title": "Ortu a yrpaeeuchroy",
+                            "subtitle": "T omycnig itfedeoir-poens rmeh l otiuanoemm p    rubeboneonyegtoiaiifa tmoofntsdlarm rjgfsndclblernunyra as  ieee sen w evu"
+                        },
+                        {
+                            "title": "Yrruarpace o rra tochyue",
+                            "subtitle": "Emmnfmelaayins b p  yengdiuiedfvoeni jro  haeui yt-etelefentanooor ir i ttslumrgnaosere dfrlcn  up ortmbsownsae o "
+                        },
+                        {
+                            "title": "Uyyc apcertr hoeoeuerarr a",
+                            "subtitle": "  eiygmooia boftu gntnenopbrmlr ereeby tvilhaf  ieynelwtrihormabre  tuaie efsnesnnnf ntms iojupdos  dmmnlsoeocradca eieu   -ote g"
+                        },
+                        {
+                            "title": "Yyeu rprrueooahctarcr a ",
+                            "subtitle": " imn e  ale pfnl bsy eofneem hye mgdt jgon yrcbtliihaoneo enir oetomgdftu wu loenmftre  cain itsivesonbrpesouetnrreruisaadma -o"
+                        }
+                    ],
+                    "locked": true,
+                    "icon": "head-side-brain-green",
+                    "key": "cta-premium-report-growth-what-energizes"
+                },
+                {
+                    "title": "What Drains You",
+                    "cta": "Get the full report to uncover 6 energy-drainers you should avoid.",
+                    "points": [
+                        {
+                            "title": " arcceoray  pehreeota yruprrua",
+                            "subtitle": "G  ndeoyrfgr sb  linnslcu  siisepfe eono  -ulneeuoioaampuowdaretb jroni yevn  emth b eentitfroamoselertfnmmeird tya ca"
+                        },
+                        {
+                            "title": "Rre aora aerrcehy rpuayupceot ",
+                            "subtitle": " mjiree ueaeisafcnut  yer anl l r nb m odann eeofaotgei-rsrop vy ir f aureobuolinh gsetpdeyinwelnfsdos"
+                        },
+                        {
+                            "title": "Ep re erouarhcoruty ryaac",
+                            "subtitle": "Yfseoasrrm ua tmlileonjofanrl ir ahuttoyd  ebnfnwmeimi onami  oes vn- rdebenopr utpdsseeft ea tuoenl ryoeg  eginic"
+                        },
+                        {
+                            "title": "Caerethcrorru  yuyor epaa",
+                            "subtitle": "Tubraasygmer fi-nareeye ot or ane msewn nehnsm euogntpet nen omli fi  eo   sofual ollmetfoiied sruibirrvc tecbndjaoypd"
+                        },
+                        {
+                            "title": "R arhruc youa oprtaceery",
+                            "subtitle": "Bi-nfllitteyoim eoruhae  u reeodecotraan ty snresbe oa f s isarufngfbcvnnneipomgmp ymme wtj h  eod  rdilge onirenunl otmesteiao"
+                        },
+                        {
+                            "title": "Ycp auorer raoyeht",
+                            "subtitle": "J iol s uionger l eeiemet nayslnwr nersdouh- frf  aso  beo murirneafn vf urebeaeepiydognttnsdplaoiy coa"
+                        }
+                    ],
+                    "locked": true,
+                    "icon": "head-side-brain-green",
+                    "key": "cta-premium-report-growth-what-drains"
+                }
+            ],
+            "tools": [
+                {
+                    "title": "Locus of Control Test",
+                    "descriptionHtml": "Dig deeper into who or what you feel is responsible for your life satisfaction, happiness, and level of fulfillment. Are you in control of your destiny?",
+                    "time": "30 minutes",
+                    "completions": 39480,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/locus_of_control.svg?v=2?v=2",
+                    "imageAlt": "A woman sits in a chair in thought \u2013 in one bubble, she hikes independently. In the other, she is told what to do by her boss.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-locus-of-control.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-locus-of-control.png",
+                    "type": "standard-test",
+                    "slug": "locus-of-control",
+                    "completed": false,
+                    "teaserHtml": "<p>This assessment covers an extremely important aspect of your life \u2013 where your sense of control is seated. It examines your attitudes regarding how your own efforts, other people, and fate shape your destiny. We\u2019ll identify which of these three primary sources of control you feel most affected by.<\/p>\n<p>That\u2019s important because when it comes to controlling your life, your perception can have a big effect on what happens to you \u2013 and how you feel about it. You may not even realize just how much emphasis you place on various influences, but once you do, you can evaluate whether any change is needed. Knowledge helps you control your own attitude, and that can be freeing. Come learn more.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/locus-of-control",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/locus-of-control",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/locus-of-control"
+                    }
+                },
+                {
+                    "title": "Dark and Light Side Test",
+                    "descriptionHtml": "Your moral choices may not be as simple as you think. This test asks you to go deep and take an honest look at your attitudes.",
+                    "time": "20 minutes",
+                    "completions": 36242,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/dark_and_light.svg?v=2?v=2",
+                    "imageAlt": "A man questions himself before two mirrors \u2013 one is held by an angel and shows love, the other is held by a devil and shows money.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-dark-and-light-side-of-personality.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-dark-and-light-side-of-personality.png",
+                    "type": "standard-test",
+                    "slug": "dark-and-light-side-of-personality",
+                    "completed": false,
+                    "teaserHtml": "<p>Everyone has multiple facets, some of which may reflect less seemly yet perfectly natural aspects of humanity \u2013 as well as its grandest potentials. Here, we ask some frank questions along key indicators in order to provide you with detailed, insightful understanding of the hidden corners of your being. Are you ready to explore who you really are? (You might be surprised.)<\/p>\n<p>It\u2019s a nuanced but enlightening assessment that will probably spark some powerful realizations for you \u2013 not necessarily about what\u2019s right or wrong, but about your deeper nature. True self-knowledge helps you move past judgment and make decisions that let you be happy with yourself \u2013 and advance in life. Sometimes all it takes is to see yourself clearly, and we\u2019re here to help you do that.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/dark-and-light-side-of-personality",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/dark-and-light-side-of-personality",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/dark-and-light-side-of-personality"
+                    }
+                },
+                {
+                    "title": "NERIS<sup>\u00ae<\/sup> Trait Scholar Test",
+                    "descriptionHtml": "Dig deeper into our personality model and understand the unique traits that make up your personality type in much fuller detail.",
+                    "time": "2 hours",
+                    "completions": 276660,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/trait_scholar.svg?v=1?v=2",
+                    "imageAlt": "An inquisitive couple \u2013 a woman stands next to a man, trying to put him together as if he were a puzzle.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-trait-scholar.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-trait-scholar.png",
+                    "type": "custom-test",
+                    "slug": "trait-scholar",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": null,
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/trait-scholar",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/trait-scholar",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/trait-scholar"
+                    }
+                },
+                {
+                    "title": "Stress Relief Tool",
+                    "descriptionHtml": "Stress levels are rising \u2013 what can you do to combat it? This tool provides actionable stress-relieving techniques for your personality type.",
+                    "time": "5 minutes",
+                    "completions": 8086,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/stress_relief_tool.svg?v=2",
+                    "imageAlt": "Stopping a collision \u2013 a stressed man and woman are at workstations, while an alarmed alien points to a screen showing an asteroid\u2019s collision path with earth.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-stress-relief.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-stress-relief.png",
+                    "type": "custom-test",
+                    "slug": "stress-relief",
+                    "completed": false,
+                    "teaserHtml": "<p>Stress levels are on the rise for almost everyone. Let\u2019s do something about that. This actionable tool is quick and easy to complete, providing tailored stress-relieving techniques geared toward your personality type and current needs.<\/p><p>This is a highly useful tool for managing stress in the moment \u2013 delivering much-needed relief. Whether you have 30 minutes, 5 minutes, or no time to spare, this tool can help you de-stress.<\/p><p>Come back to this tool any time you feel stressed and instantly get techniques and insights that fit your busy schedule, allowing you to actually implement and benefit from them.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/stress-relief",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/stress-relief",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/stress-relief"
+                    }
+                },
+                {
+                    "title": "Coping Styles Test",
+                    "descriptionHtml": "There are four primary ways to cope with crisis. This test explores the dominant and secondary techniques you\u2019re likely to turn to.",
+                    "time": "15 minutes",
+                    "completions": 17134,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/coping_styles.svg?v=2",
+                    "imageAlt": "A meditating man hovers above a rug \u2013 he\u2019s surrounded by plants and a dog. One monkey places a tack under the man while another laughs.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-coping-styles.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-coping-styles.png",
+                    "type": "standard-test",
+                    "slug": "coping-styles",
+                    "completed": false,
+                    "teaserHtml": "<p>This assessment examines your coping style when it comes to deeply challenging situations, whether sudden or long term. It explains four main coping strategies and determines which among them are your primary and secondary methods. It also offers feedback to help you understand the pros and cons of your coping style.<\/p>\n<p>Life can offer intense pressure at times, and we each deal with it in different ways. Your way of coping may feel natural \u2013 perhaps it\u2019s the only way you know \u2013 but there are many ways. Learning about coping styles and your own habits can help you gain a broader view and maybe even access additional strength and ways of handling stress. Who wouldn\u2019t want that? Check it out.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/coping-styles",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/coping-styles",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/coping-styles"
+                    }
+                },
+                {
+                    "title": "Optimism and Pessimism Test",
+                    "descriptionHtml": "This simple test measures your levels of both optimism and pessimism in a novel way. Find out where you fall in each of these areas.",
+                    "time": "20 minutes",
+                    "completions": 17952,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/optimism.svg?v=2",
+                    "imageAlt": "A man and woman stand in the rain while a dog looks on \u2013 the man is miserable, the woman has her arms raised in joy.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-optimism-and-pessimism.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-optimism-and-pessimism.png",
+                    "type": "standard-test",
+                    "slug": "optimism-and-pessimism",
+                    "completed": false,
+                    "teaserHtml": "<p>How optimistic are you? What\u2019s the effect of pessimism on your life? This assessment unlocks the answers to these questions by measuring your attitudes about optimism and pessimism. It offers a candid yet inspired way to learn about yourself and get a new perspective on <em>your <\/em>perspective through our detailed feedback.<\/p>\n<p>But this isn\u2019t just passive knowledge. Understanding how you think about the future, success and failure, and more can empower you to be happier and make progress in life. An objective assessment is a great way to see (and maybe rethink) how your attitudes work for you and where you might need more balance. Your outlook on life affects your life, and examining yourself is an important step toward becoming your best self. We\u2019re optimistic that we can help you do that.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/optimism-and-pessimism",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/optimism-and-pessimism",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/optimism-and-pessimism"
+                    }
+                },
+                {
+                    "title": "Thirst for Knowledge Test",
+                    "descriptionHtml": "What is your interest in gaining knowledge? How does your desire for learning affect your life? This tool will help you explore that.",
+                    "time": "20 minutes",
+                    "completions": 5127,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/thirst_for_knowledge.svg?v=2",
+                    "imageAlt": "An explorer \u2013 a kneeling man holds a magnifying glass up to a baby rhinoceros, while the mother rhino stands behind him.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-thirst-for-knowledge.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-thirst-for-knowledge.png",
+                    "type": "standard-test",
+                    "slug": "thirst-for-knowledge",
+                    "completed": false,
+                    "teaserHtml": "<p>This innovative tool measures three areas: your passion for learning, your curiosity, and your need for intellectual engagement. How do these aspects differ? That\u2019s just one of the things we explore as we provide insightful feedback on how you learn as well as advice on balancing your approach to learning.<\/p>\n<p>Everyone has different motivations behind their learning habits, and it isn\u2019t always easy to see ourselves as we truly are. But how you learn can have a profound effect on your life, especially your academic and professional progress. If you\u2019re ready to take your understanding to the next level, we\u2019ll help you get there.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/thirst-for-knowledge",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/thirst-for-knowledge",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/thirst-for-knowledge"
+                    }
+                },
+                {
+                    "title": "Imagination and Beliefs Test",
+                    "descriptionHtml": "How does your imagination work? What is your belief about magic? Explore the role of imagination, magic, and belief in your life.",
+                    "time": "20 minutes",
+                    "completions": 12674,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/imagination_magic.svg?v=2",
+                    "imageAlt": "A man and woman sit under the stars searching for UFOs with a telescope, seeing none. Two sneaky aliens hide behind their chairs.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-imagination-and-magic-beliefs.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-imagination-and-magic-beliefs.png",
+                    "type": "standard-test",
+                    "slug": "imagination-and-magic-beliefs",
+                    "completed": false,
+                    "teaserHtml": "<p>This tool measures how colorful your beliefs are and offers feedback and advice on how you approach both the realm of the known and the fertile ground of the unknowable. Rationality and facts are the cornerstone of knowledge, but imagination also has its place in unlocking the creativity of the most intellectually discriminating mind.<\/p>\n<p>You\u2019ll come to understand yourself better, helping you adjust your own balance between reason and belief to move your life forward. The power of your mind to make your life happier and more successful is certain, and accessing that power might rest on revising your thinking and perspective. The truth is out there. Answers await, here.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/imagination-and-magic-beliefs",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/imagination-and-magic-beliefs",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/imagination-and-magic-beliefs"
+                    }
+                },
+                {
+                    "title": "Traveling Preferences Test",
+                    "descriptionHtml": "This simple test delves into your preferred choices during those times when you leave home to explore the world.",
+                    "time": "20 minutes",
+                    "completions": 10941,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/travel.svg?v=2",
+                    "imageAlt": "A couple traveling \u2013 a man drives a hovercar laden with luggage. A woman and a dog look out the windows at the unusual plants.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-traveling-preferences.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-traveling-preferences.png",
+                    "type": "standard-test",
+                    "slug": "traveling-preferences",
+                    "completed": false,
+                    "teaserHtml": "<p>This lighter test takes a look at how you like to travel and experience other cultures and places. Do you go with the flow or blaze your own trail to parts unknown? Our assessment feedback offers a nice summation of preferences that you might not have fully realized before.<\/p>\n<p>You can take that new perspective with you the next time you travel \u2013 and maybe it will inspire some changes that can help you make the most of your travel experiences. There may be more awaiting you than your current approach has revealed, so is it time to try something different? Come explore what lies ahead.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/traveling-preferences",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/traveling-preferences",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/traveling-preferences"
+                    }
+                }
+            ],
+            "isPrivate": false,
+            "showTests": false,
+            "suiteCtaData": null,
+            "suiteMaterialData": null
+        },
+        "relationships": {
+            "key": "relationships",
+            "title": "Your Relationships",
+            "intro": "<p>In relationships, whether romantic, familial, or platonic, you shine as a deeply committed and intuitive partner. Your ability to understand and cater to others\u2019 emotional needs makes you a valued friend and confidant. You have a gift for creating deep, meaningful connections and fostering environments where others feel safe to be their authentic selves.<\/p>\n<p>However, your desire to maintain harmony and your tendency to be overly accommodating can sometimes lead you to neglect your own needs. Learning to express your own desires and maintain your individuality within relationships is crucial for your emotional health. Remember, the most fulfilling relationships are those where both parties feel equally valued and understood. Your journey in relationships involves finding the balance between your natural giving nature and the necessity of receiving in return.<\/p>",
+            "image": {
+                "src": "https:\/\/www.16personalities.com\/static\/images\/profile\/reports\/protagonist\/profile_scene_protagonist_your_relationships_neutral_male.svg",
+                "alt": "An ENFJ (Protagonist) man walking across a wooden bridge with his partner in a forest setting. Behind them is a cozy house with a green roof, surrounded by evergreen trees and rolling hills."
+            },
+            "traits": [
+                {
+                    "title": "Authenticity",
+                    "subtitle": "Your tendency to be true to yourself, your values, and your beliefs, even when it might be easier to conform.",
+                    "score": 100
+                },
+                {
+                    "title": "Loyalty",
+                    "subtitle": "The strength of your commitment and faithfulness to people, ideas, or causes that are important to you.",
+                    "score": 100
+                },
+                {
+                    "title": "Altruism",
+                    "subtitle": "Your inclination to put others\u2019 needs before your own and act selflessly for the greater good.",
+                    "score": 100
+                },
+                {
+                    "title": "Emotional Intelligence",
+                    "subtitle": "Your ability to recognize, understand, and manage your own emotions, as well as to perceive and influence the emotions of others.",
+                    "score": 100
+                }
+            ],
+            "insights": [
+                {
+                    "title": "Your Strengths",
+                    "points": [
+                        {
+                            "title": "Creating Emotional Openness",
+                            "subtitle": "You naturally enable people around you to comfortably share their true feelings."
+                        },
+                        {
+                            "title": "Dedication to Harmony",
+                            "subtitle": "Your insight helps smooth conflicts, bringing peace and understanding back into relationships."
+                        },
+                        {
+                            "title": "Attentive to Needs",
+                            "subtitle": "You thoughtfully consider what friends and loved ones require to feel supported."
+                        },
+                        {
+                            "title": "Expressing Warmth Freely",
+                            "subtitle": "You help others feel safe by openly affirming and appreciating their value."
+                        },
+                        {
+                            "title": "Encouraging Growth",
+                            "subtitle": "You consistently inspire those around you to pursue their own goals and well-being."
+                        },
+                        {
+                            "title": "Cultivating Trust",
+                            "subtitle": "Your sincerity and kindness build loving bonds that withstand challenges."
+                        }
+                    ],
+                    "locked": false,
+                    "icon": "strength",
+                    "key": "cta-premium-report-relationships-strengths"
+                },
+                {
+                    "title": "Your Weaknesses",
+                    "points": [
+                        {
+                            "title": "Fear of Disappointing Others",
+                            "subtitle": "You can worry excessively about failing to meet others\u2019 expectations."
+                        },
+                        {
+                            "title": "Overinvolved in Others\u2019 Problems",
+                            "subtitle": "Your compassion sometimes pulls you too deeply into friends\u2019 and family\u2019s emotional challenges."
+                        },
+                        {
+                            "title": "Suppressing Your Desires",
+                            "subtitle": "To maintain harmony, you tend to avoid clearly expressing your own needs to loved ones."
+                        },
+                        {
+                            "title": "Expectations of Reciprocity",
+                            "subtitle": "Because you willingly offer emotional support, you occasionally feel hurt if it\u2019s not returned in equal measure."
+                        },
+                        {
+                            "title": "Overlooking Red Flags",
+                            "subtitle": "Your belief in people\u2019s goodwill may blind you to signs of unhealthy relationships."
+                        },
+                        {
+                            "title": "Discomfort with Boundaries",
+                            "subtitle": "You struggle to set clear limits, even when others\u2019 demands strain your emotional resources."
+                        }
+                    ],
+                    "locked": false,
+                    "icon": "weakness",
+                    "key": "cta-premium-report-relationships-weaknesses"
+                },
+                {
+                    "title": "Your Relationship Superpowers",
+                    "cta": "Get the full report to discover 6 hidden relationship strengths.",
+                    "points": [
+                        {
+                            "title": "Rrcop y etuaheray",
+                            "subtitle": "Eeuso aee meugpfheifsgyeitnetrmnm nr iaantrtihsaligb uesricrjdle ypeo  fmweo dnob   bn t rottsf u b-rmvo n oiydooeoanem alnlneci "
+                        },
+                        {
+                            "title": "R rorreroapahceu eryc aeyut",
+                            "subtitle": "Ipnaejuf nsae noteernmdo nesy ny steiehgtletubo ilsi ecbdbv  tirtg ur f eoelmoe  nrl-o em rudmwinoiamaa  pofoyranfsr"
+                        },
+                        {
+                            "title": " pya hoeyuarrruarcctr oe",
+                            "subtitle": "C  oponrboheafy nim odal  nnfriognnif-i l   a oeee neateo ebybtem irtesurifsnoelgtt adrjmoe mnuwuseti ysepavs rlmdure"
+                        },
+                        {
+                            "title": "Yetr eecr creuya pooruraarh",
+                            "subtitle": "O uipoiesn errlnyeucedyg rw ar lo  serduinvjsnofagamta-fent b po  n osd lf faoaryutlrnne eb ehoeieiesim"
+                        },
+                        {
+                            "title": "Rae tyua coeohyrpr",
+                            "subtitle": "Esntano morfuur saj no nrbw  chaio  dritibgnset yieuyveyeidr-  nn feopee ulonsderaflag e faps mlreoeil"
+                        },
+                        {
+                            "title": " ayuohtyrurarpeer co",
+                            "subtitle": "Ynmfite r   nooaa ielfnersenrtnbmsbe nr teeluvniofd eielroaow eirmymufrp-asogdda ims l  nhyiuuecetopsgnej  ao "
+                        }
+                    ],
+                    "locked": true,
+                    "icon": "chess-board-green",
+                    "key": "cta-premium-report-relationships-superpowers"
+                },
+                {
+                    "title": "Relationship Pitfalls",
+                    "cta": "Get the full report to identify 6 habits that may strain your relationships.",
+                    "points": [
+                        {
+                            "title": "R roceopaereuc yharuryate ",
+                            "subtitle": "Tddoylnlee  tifrpn  ibs- ai  nporwmusoy ooeybs  srhunnag aaieue mce gerai n fareisfojeeudelovrnrlftn e"
+                        },
+                        {
+                            "title": "Y rh rrcuo oyctuearepa",
+                            "subtitle": "Eennbt msoenalasluopydfaus eetrrrueghr bf isjaieamewr oope -nnyiaer  ovonl efei nydt  nd fur igoil s"
+                        },
+                        {
+                            "title": " rtuahycauropo rerey",
+                            "subtitle": " nroef   gua jotlaedy  tmtiinwrme fpy pey-oebls n raslneaiifafuuoels rhtcusminomrroeten eddn  msevaerio enigobn"
+                        },
+                        {
+                            "title": "Tre ao curraeeuc royayeprh",
+                            "subtitle": "Ny mfftirhfrsnrpba-voess jeoa dbfgyyorlo loiesiimoinuten oetp e am urc tre m aans mwlne eni  uctlieebu eeondrognoda te "
+                        },
+                        {
+                            "title": "A tupreaeh ryocr",
+                            "subtitle": " wumuyin yarsrfeo rd afe ees thproeeo-aeu  ln lavdna te yeenioonjsicfa fiem osrilripdslg noterbo nngb u"
+                        },
+                        {
+                            "title": "Aayprc etue coraeouerr yhrr",
+                            "subtitle": "Ioc l giisadyy rsfdre ehwmion  i of  tlni eebanesninonrrnmtaesvpomr mn  tngray uurmo-eeolfdes f tteuepubeot leojaa"
+                        }
+                    ],
+                    "locked": true,
+                    "icon": "chess-board-green",
+                    "key": "cta-premium-report-relationships-pitfalls"
+                }
+            ],
+            "tools": [
+                {
+                    "title": "Couple Analysis",
+                    "descriptionHtml": "A great tool for couples. Learn how your personalities are likely to interact, and how you can connect on an even deeper level.",
+                    "time": "30 minutes",
+                    "completions": 42784,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/couple_analysis.svg?v=2",
+                    "imageAlt": "A couple in love \u2013 an artist next to his painting and an explorer next to her gear.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-couple-analysis.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-couple-analysis.png",
+                    "type": "custom-test",
+                    "slug": "couple-analysis",
+                    "completed": false,
+                    "teaserHtml": "<p>This tool allows you to explore the personality trait interactions and compatibilities between you and your partner. It can be a profound, eye-opening experience. You\u2019ll learn about how your traits are likely to play off one another and get tailored advice on how you can approach your similarities and differences in positive, beneficial ways.<\/p>\n<p>Harmony and happiness don\u2019t require that partners be similar, and learning to blend the best of both your personalities into a happy romantic relationship is an ongoing journey. Some help along the way is invaluable. This tool offers you insightful understanding that will help you smooth out love\u2019s rough spots and make your relationship even more joyful. Deep understanding brings deeper connection, so dive in.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/couple-analysis",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/couple-analysis",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/couple-analysis"
+                    }
+                },
+                {
+                    "title": "Romantic Fulfillment Test",
+                    "descriptionHtml": "Grasp the roles that confidence and optimism play in your relationships, as well as what makes someone a good match for you.",
+                    "time": "40 minutes",
+                    "completions": 15350,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/romantic_fullfilment.svg?v=2?v=2",
+                    "imageAlt": "Vampires being seated to dinner \u2013 a gargoyle invites a man and woman with fangs to a table set with wine.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-romantic-fulfillment.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-romantic-fulfillment.png",
+                    "type": "standard-test",
+                    "slug": "romantic-fulfillment",
+                    "completed": false,
+                    "teaserHtml": "<p>What does it take to make a relationship really work? This tool offers an in-depth examination of your relationship confidence, optimism, and emotional attunement \u2013 three powerful factors in determining your relationship satisfaction. You\u2019ll also get advice on how to handle trouble areas and build a deeper connection with the one you love.<\/p>\n<p>When you\u2019re happy, it\u2019s a lot easier to make your partner happy, and those two things combined bring about lasting fulfillment for you both. But first, you need to understand what works and what doesn\u2019t \u2013 and we\u2019ll help you find those answers and a solid path to ongoing joy. It all starts with knowledge, so let\u2019s see where you are \u2013 and where you can go.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/romantic-fulfillment",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/romantic-fulfillment",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/romantic-fulfillment"
+                    }
+                },
+                {
+                    "title": "Get to Know Your Partner",
+                    "descriptionHtml": "A little get-to-know-you game for you and your romantic partner. We\u2019ll start off easy, but you may find that there\u2019s more to each of you than you thought.",
+                    "time": "20 minutes",
+                    "completions": 287437,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/partner_card_game.svg?v=2?v=2",
+                    "imageAlt": "A couple in love \u2013 a man and woman sit at a restaurant playing a question game.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-get-to-know-your-partner.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-get-to-know-your-partner.png",
+                    "type": "",
+                    "slug": "get-to-know-your-partner",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": "Play the game",
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/get-to-know-your-partner",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/get-to-know-your-partner",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/get-to-know-your-partner"
+                    }
+                },
+                {
+                    "title": "Parenting Styles Test",
+                    "descriptionHtml": "Whether you have children already or hope to become a parent in the future, this test offers you useful insights into your parenting style.",
+                    "time": "20 minutes",
+                    "completions": 9514,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/parenting.svg?v=2?v=2",
+                    "imageAlt": "A family camping \u2013 a dad and his daughter roast marshmallows on the open fire while a friendly bear family waves.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-parenting-styles.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-parenting-styles.png",
+                    "type": "standard-test",
+                    "slug": "parenting-styles",
+                    "completed": false,
+                    "teaserHtml": "<p>Parenting is stressful, especially when you feel conflicted between your natural impulses and all those idealistic theories out there. Our test helps you step back and take an objective look at your parenting style, offering supportive feedback that can help you evaluate your approach. This includes a look at your child\u2019s likely responses to your methods \u2013 an important component.<\/p>\n<p>What works best in your situation is unique, but understanding what\u2019s really going on is a critical step in refining how you approach your relationship with your child. What\u2019s more important than that? We know how challenging parenting can be (most of us here at 16Personalities are parents), and we\u2019ve designed this assessment not just to boost your knowledge but also to help make your life easier. Take a break and check it out.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": true,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/parenting-styles",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/parenting-styles",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/parenting-styles"
+                    }
+                },
+                {
+                    "title": "Single Styles Explorer",
+                    "descriptionHtml": "Are you single and seeking romance (or not)? Explore how your behavior relates to your search for love and get guidance on achieving what you want.",
+                    "time": "10 minutes",
+                    "completions": 7633,
+                    "premium": true,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/single_styles_explorer.svg?v=2",
+                    "imageAlt": "Enjoying your own company \u2013 a person rides a motorcycle down a quiet country road surrounded by cacti. A dog runs alongside them.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-single-styles-explorer.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-single-styles-explorer.png",
+                    "type": "custom-test",
+                    "slug": "single-styles-explorer",
+                    "completed": false,
+                    "teaserHtml": "<p>Understanding yourself is a powerful step toward romantic happiness. This tool measures several key factors by letting you choose between contrasting but resonant behavioral scenarios. Based on what best matches your life, we\u2019ll offer a thoughtful examination of how your style of being single relates to your love life, including some pros, cons, and helpful tips.<\/p><p>The drive to find love is nearly universal, but many people end up seeking a version of love that\u2019s at odds with what truly makes them happy. That\u2019s why exploring yourself is important \u2013 your social priorities and habits when you\u2019re on your own can affect what works best for you in love. Not everyone needs to pursue romance in the same way, so let\u2019s explore your Single Style.<\/p>",
+                    "actionText": "Learn more",
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/single-styles-explorer",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/single-styles-explorer",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/single-styles-explorer"
+                    }
+                },
+                {
+                    "title": "Type Guesser (Partner)",
+                    "descriptionHtml": "Are you trying to figure out what personality type your partner belongs to? You may find that this simple tool helps.",
+                    "time": "10 minutes",
+                    "completions": 220745,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/type_guesser_romance.svg?v=2",
+                    "imageAlt": "A couple skating \u2013 a man and woman skate on a pond. Nearby an alarmed ogre gestures at a crack in the ice.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-type-guesser-romance.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-type-guesser-romance.png",
+                    "type": "type-guesser",
+                    "slug": "romance",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": null,
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/romance",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/type-guessers\/romance",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/romance"
+                    }
+                },
+                {
+                    "title": "Type Guesser (Parent)",
+                    "descriptionHtml": "Are you trying to figure out what personality type your parent belongs to? You may find that this simple tool helps.",
+                    "time": "10 minutes",
+                    "completions": 96584,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/type_guesser_parent.svg?v=2?v=2",
+                    "imageAlt": "A parent and child \u2013 Luke Skywalker holds a yin yang symbol and looks up questioningly at Darth Vader, who holds a Death Star.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-type-guesser-parent.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-type-guesser-parent.png",
+                    "type": "type-guesser",
+                    "slug": "parent",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": null,
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/parent",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/type-guessers\/parent",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/parent"
+                    }
+                },
+                {
+                    "title": "Type Guesser (Child)",
+                    "descriptionHtml": "Are you trying to figure out what personality type your teenage child belongs to? You may find that this simple tool helps.",
+                    "time": "10 minutes",
+                    "completions": 25952,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/type_guesser_child.svg?v=2?v=2",
+                    "imageAlt": "A family playing soccer \u2013 a boy kicks a soccer ball towards a net where his dad plays goalie. An excited dog watches.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-type-guesser-child.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-type-guesser-child.png",
+                    "type": "type-guesser",
+                    "slug": "child",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": null,
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/child",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/type-guessers\/child",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/child"
+                    }
+                },
+                {
+                    "title": "Type Guesser (Friend)",
+                    "descriptionHtml": "Are you trying to figure out what personality type your friend belongs to? You may find that this simple tool helps.",
+                    "time": "10 minutes",
+                    "completions": 139531,
+                    "premium": false,
+                    "image": "https:\/\/static.neris-assets.com\/images\/assessments\/type_guesser_friendship.svg?v=2?v=2",
+                    "imageAlt": "Friends with flowers \u2013 a man with a mohawk and a woman in a nice dress arrange a bouquet at a table. A carnivorous plant helps.",
+                    "ogImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1200x630-type-guesser-friendships.png",
+                    "twImage": "https:\/\/www.16personalities.com\/static\/images\/og\/specialized-tests\/1024x512-type-guesser-friendships.png",
+                    "type": "type-guesser",
+                    "slug": "friendships",
+                    "completed": false,
+                    "teaserHtml": null,
+                    "actionText": null,
+                    "hasResultsPage": false,
+                    "links": {
+                        "results": null,
+                        "preview": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/friendships",
+                        "test": "https:\/\/www.16personalities.com\/specialized-tests\/type-guessers\/friendships",
+                        "default": "https:\/\/www.16personalities.com\/specialized-tests\/preview\/friendships"
+                    }
+                }
+            ],
+            "isPrivate": false,
+            "showTests": false,
+            "suiteCtaData": null,
+            "suiteMaterialData": null
+        },
+        "templateParts": {
+            "influentialTraits": "Influential Traits",
+            "traitsCta": {
+                "text": "Get the full report to unlock these results and include them in your personality analysis.",
+                "button": "Get access now",
+                "key": "cta-premium-report-traits"
+            },
+            "takeTestCta": {
+                "text": "Please complete the supplementary test to see these results.",
+                "button": "Continue",
+                "key": "cta-premium-report-take-test"
+            },
+            "finalCta": {
+                "badge": "Unlock now",
+                "title": "Your story isn\u2019t complete yet",
+                "subtitle": "Dive deeper into your unique traits like perfectionism, resilience, and emotional intelligence. Unlock the premium report to discover these hidden facets of your personality, along with personalized insights for personal growth.",
+                "price": "<span class=\"tw-mt-[2px] tw-text-right tw-pe-[2px] tw-text-font-p-tn tw-leading-font-p-tn tw-tracking-font-p-tn medium:tw-text-font-p-tn-medium medium:tw-leading-font-p-tn-medium medium:tw-mt-[4px]\">\u20a6<\/span><span class=\"tw-break-keep tw-col-start-2 tw-text-font-h5 tw-leading-font-h5 tw-tracking-font-h5 medium:tw-text-font-h5-medium medium:tw-leading-font-h5-medium medium:tw-tracking-font-h5-medium large:tw-text-font-h5-huge large:tw-leading-font-h5-huge large:tw-tracking-font-h5-huge\">3,499<\/span>",
+                "button": "Unlock full results",
+                "guarantee": "30-day money-back guarantee if you are not satisfied.",
+                "img": {
+                    "src": "https:\/\/www.16personalities.com\/static\/images\/profile\/reports\/protagonist\/upgrade.svg",
+                    "alt": ""
+                },
+                "key": "cta-premium-report-final"
+            },
+            "retakes": {
+                "main": "Retake main test",
+                "premium": "Retake supplementary test"
+            }
+        }
+    },
+    "contentType": "description",
+    "contentId": 50,
+    "socialMediaTitle": "Protagonist+Personality",
+    "pageShares": "289K",
+    "typeCode": "ENFJ",
+    "pageTitle": "ENFJ Personality (Protagonist)",
+    "color": "green",
+    "mainQuizResults": {
+        "EI": 3,
+        "SN": 14,
+        "TF": 38,
+        "JP": 30,
+        "AT": 11,
+        "personality": "ENFJ",
+        "type": "ENFJ",
+        "variant": "assertive",
+        "scores": {
+            "EI": 3,
+            "SN": 14,
+            "TF": 38,
+            "JP": 30,
+            "AT": 11
+        },
+        "gender": "male",
+        "factsheetUrl": "https:\/\/www.16personalities.com\/static\/factsheets\/Protagonist (Assertive) (Male).pdf"
+    },
+    "header": {
+        "nameTitle": "<span class=\"\">Protagonist<\/span>",
+        "codeSubtitle": "ENFJ Personality",
+        "img": {
+            "src": {
+                "desktop": "https:\/\/www.16personalities.com\/static\/images\/types\/headers\/protagonist-desktop2.svg",
+                "tablet": "https:\/\/www.16personalities.com\/static\/images\/types\/headers\/protagonist-desktop1.svg",
+                "mobile": "https:\/\/www.16personalities.com\/static\/images\/types\/headers\/protagonist-mobile.svg"
+            },
+            "alt": "A scene depicting the Protagonist personality type (ENFJ). An adult ENFJ, wearing a green soccer jersey, stands on a soccer field with three young players, all in matching uniforms. The ENFJ holds a soccer ball and gestures enthusiastically, appearing to be coaching or mentoring the children. In the background, soccer goals and trees suggest an outdoor sports setting. The image conveys the ENFJ\u2019s natural inclination towards leadership, especially in guiding and developing others."
+        },
+        "animation": {
+            "src": "https:\/\/animations.neris-assets.com\/type-descriptions\/introductions\/protagonist.svg",
+            "alt": "Scene showing a Protagonist personality type."
+        }
+    },
+    "userName": null,
+    "personality": {
+        "niceName": "Protagonist",
+        "color": "green",
+        "fullCode": "ENFJ-A",
+        "avatarSrc": "https:\/\/www.16personalities.com\/static\/animations\/avatars\/all\/protagonist-male.json",
+        "avatarAlt": "ENFJ avatar",
+        "avatarSrcStatic": "https:\/\/www.16personalities.com\/static\/images\/personality-types\/avatars\/enfj-protagonist-male.svg?v=3",
+        "roleKey": "diplomats",
+        "typeCode": "ENFJ",
+        "typeNameKey": "protagonist",
+        "typeCodeKey": "enfj",
+        "snippet": "Protagonists are inspiring optimists, readily taking action to do what they feel is right.",
+        "scales": [
+            "Energy",
+            "Mind",
+            "Nature",
+            "Tactics",
+            "Identity"
+        ],
+        "traitNames": {
+            "energy": "Extraverted",
+            "mind": "Intuitive",
+            "nature": "Feeling",
+            "tactics": "Judging",
+            "identity": "Assertive"
+        },
+        "traits": [
+            {
+                "key": "extraverted",
+                "label": "Energy",
+                "color": "blue",
+                "score": 3,
+                "pct": 52,
+                "trait": "Extraverted",
+                "link": "https:\/\/www.16personalities.com\/articles\/energy-introverted-vs-extraverted",
+                "reverse": true,
+                "reversed": false,
+                "titles": [
+                    "Extraverted",
+                    "Introverted"
+                ],
+                "description": "Extraverted individuals readily enjoy group activities and value social interaction. They tend to be outwardly enthusiastic and express their excitement.",
+                "snippet": "You likely get energized by social interaction and tend to openly express your enthusiasm and excitement.",
+                "imageAlt": "A scene showing a group of friends sitting and chatting around a table.",
+                "imageSrc": "https:\/\/www.16personalities.com\/static\/images\/theory\/traits\/16personalities_trait_extraverted.svg"
+            },
+            {
+                "key": "intuitive",
+                "label": "Mind",
+                "color": "yellow",
+                "score": 14,
+                "pct": 57,
+                "trait": "Intuitive",
+                "link": "https:\/\/www.16personalities.com\/articles\/mind-intuitive-vs-observant",
+                "reverse": true,
+                "reversed": false,
+                "titles": [
+                    "Intuitive",
+                    "Observant"
+                ],
+                "description": "Intuitive individuals are very imaginative, open-minded, and curious. They value originality and focus on hidden meanings and distant possibilities.",
+                "snippet": "You\u2019re likely very imaginative and open-minded, focusing on hidden meanings and distant possibilities.",
+                "imageAlt": "A scene showing two researchers discussing a flying car.",
+                "imageSrc": "https:\/\/www.16personalities.com\/static\/images\/theory\/traits\/16personalities_trait_intuitive.svg"
+            },
+            {
+                "key": "feeling",
+                "label": "Nature",
+                "color": "green",
+                "score": 38,
+                "pct": 69,
+                "trait": "Feeling",
+                "link": "https:\/\/www.16personalities.com\/articles\/nature-thinking-vs-feeling",
+                "reverse": false,
+                "reversed": true,
+                "titles": [
+                    "Thinking",
+                    "Feeling"
+                ],
+                "description": "Feeling individuals value emotional expression and sensitivity. They place a lot of importance on empathy, social harmony, and cooperation.",
+                "snippet": "You likely value emotional expression and sensitivity, prioritizing empathy, social harmony, and cooperation.",
+                "imageAlt": "A scene showing two friends, one of whom is sad and is being consoled by another.",
+                "imageSrc": "https:\/\/www.16personalities.com\/static\/images\/theory\/traits\/16personalities_trait_feeling.svg"
+            },
+            {
+                "key": "judging",
+                "label": "Tactics",
+                "color": "purple",
+                "score": 30,
+                "pct": 65,
+                "trait": "Judging",
+                "link": "https:\/\/www.16personalities.com\/articles\/tactics-judging-vs-prospecting",
+                "reverse": true,
+                "reversed": false,
+                "titles": [
+                    "Judging",
+                    "Prospecting"
+                ],
+                "description": "Judging individuals are decisive, thorough, and highly organized. They value clarity, predictability, and closure, preferring structure and planning to spontaneity.",
+                "snippet": "You\u2019re likely organized, decisive, and thorough, valuing structure and planning over spontaneity.",
+                "imageAlt": "A scene showing a couple going around the store with a shopping list.",
+                "imageSrc": "https:\/\/www.16personalities.com\/static\/images\/theory\/traits\/16personalities_trait_judging.svg"
+            },
+            {
+                "key": "assertive",
+                "label": "Identity",
+                "color": "red",
+                "score": 11,
+                "pct": 56,
+                "trait": "Assertive",
+                "link": "https:\/\/www.16personalities.com\/articles\/identity-assertive-vs-turbulent",
+                "reverse": true,
+                "reversed": false,
+                "titles": [
+                    "Assertive",
+                    "Turbulent"
+                ],
+                "description": "Assertive individuals are self-assured, even-tempered, and resistant to stress. They refuse to worry too much and tend to be self-confident when striving to achieve goals.",
+                "snippet": "You\u2019re likely self-assured, even-tempered, and resistant to stress, refusing to worry too much.",
+                "imageAlt": "A scene showing a relaxed office worker paying no attention to their manager who is walking up to them.",
+                "imageSrc": "https:\/\/www.16personalities.com\/static\/images\/theory\/traits\/16personalities_trait_assertive.svg"
+            }
+        ]
+    },
+    "mainTestPublicString": "enfj-a\/m\/12gmof83f",
+    "isPremium": false,
+    "hasPremiumResults": false,
+    "premiumQuizUrl": "https:\/\/www.16personalities.com\/supplementary-test",
+    "product": {
+        "checkoutReturnUrl": "https:\/\/www.16personalities.com\/profiles\/enfj-a\/m\/12gmof83f",
+        "slug": "premium_personality_report_options_locale_en"
+    },
+    "isSample": false
+}
